@@ -6,3 +6,9 @@ node_modules
 dist
 **/dist
 *.log
+.github
+private
+private.pub
+
+docker-compose.yml
+Dockerfile
